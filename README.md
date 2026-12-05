@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/danuvarshney29/leetcode-questions/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/danuvarshney29/leetcode-questions/tree/master/0056-merge-intervals) |
+| [0242-valid-anagram](https://github.com/danuvarshney29/leetcode-questions/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/danuvarshney29/leetcode-questions/tree/master/0242-valid-anagram) |
 | [0657-robot-return-to-origin](https://github.com/danuvarshney29/leetcode-questions/tree/master/0657-robot-return-to-origin) |
 ## Simulation
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/danuvarshney29/leetcode-questions/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/danuvarshney29/leetcode-questions/tree/master/0242-valid-anagram) |
 ## Tree
 |  |
 | ------- |
