@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/danuvarshney29/leetcode-questions/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/danuvarshney29/leetcode-questions/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/danuvarshney29/leetcode-questions/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0682-baseball-game](https://github.com/danuvarshney29/leetcode-questions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/danuvarshney29/leetcode-questions/tree/master/0704-binary-search) |
 | [1550-three-consecutive-odds](https://github.com/danuvarshney29/leetcode-questions/tree/master/1550-three-consecutive-odds) |
@@ -16,11 +17,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/danuvarshney29/leetcode-questions/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0018-4sum](https://github.com/danuvarshney29/leetcode-questions/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/danuvarshney29/leetcode-questions/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/danuvarshney29/leetcode-questions/tree/master/0242-valid-anagram) |
 ## Math
 |  |
