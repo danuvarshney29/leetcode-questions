@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/danuvarshney29/leetcode-questions/tree/master/0704-binary-search) |
 | [1550-three-consecutive-odds](https://github.com/danuvarshney29/leetcode-questions/tree/master/1550-three-consecutive-odds) |
 | [1672-richest-customer-wealth](https://github.com/danuvarshney29/leetcode-questions/tree/master/1672-richest-customer-wealth) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/danuvarshney29/leetcode-questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Two Pointers
 |  |
