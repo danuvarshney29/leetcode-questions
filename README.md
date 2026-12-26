@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/danuvarshney29/leetcode-questions/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/danuvarshney29/leetcode-questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2951-find-the-peaks](https://github.com/danuvarshney29/leetcode-questions/tree/master/2951-find-the-peaks) |
 ## Two Pointers
 |  |
 | ------- |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/danuvarshney29/leetcode-questions/tree/master/0152-maximum-product-subarray) |
+## Enumeration
+|  |
+| ------- |
+| [2951-find-the-peaks](https://github.com/danuvarshney29/leetcode-questions/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->
