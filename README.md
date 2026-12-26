@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/danuvarshney29/leetcode-questions/tree/master/0069-sqrtx) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/danuvarshney29/leetcode-questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2769-find-the-maximum-achievable-number](https://github.com/danuvarshney29/leetcode-questions/tree/master/2769-find-the-maximum-achievable-number) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/danuvarshney29/leetcode-questions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/danuvarshney29/leetcode-questions/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/danuvarshney29/leetcode-questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/danuvarshney29/leetcode-questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/danuvarshney29/leetcode-questions/tree/master/0162-find-peak-element) |
@@ -138,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2951-find-the-peaks](https://github.com/danuvarshney29/leetcode-questions/tree/master/2951-find-the-peaks) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/danuvarshney29/leetcode-questions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
